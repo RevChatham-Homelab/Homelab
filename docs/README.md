@@ -4,9 +4,9 @@
 
 **Document:** Documentation Overview
 
-**Document Version:** 1.0.0
+**Document Version:** 1.1.0
 
-**Last Reviewed:** 2026-07-15
+**Last Reviewed:** 2026-11-01
 
 **Status:** Operational
 
@@ -14,49 +14,57 @@
 
 Welcome to the documentation for the RevChatham Homelab.
 
-This documentation explains how the homelab is designed, deployed, maintained, secured, and documented.
+This documentation explains how the homelab is designed, deployed, maintained, secured, monitored, recovered, and documented.
 
 ## Documentation Standards
 
 The documentation in this repository is governed by the following standards, templates, and operational specifications:
 
-1. `templates/DOCUMENTATION_STANDARD.md`
+1. `standards/DOCUMENTATION_STANDARD.md`
 2. `templates/README_TEMPLATE.md`
 3. `templates/AUDIT_TEMPLATE.md`
 4. `templates/ENVIRONMENT_STANDARD.md`
 5. `templates/SERVICE_REVIEW_CHECKLIST.md`
 6. `BACKUP_RESTORE_RECOVER/RECOVERY_POINT_STANDARD.md`
+7. `incidents/INCIDENT_REPORT_STANDARD.md`
 
 ---
 
 ## Documentation Structure
 
-| Folder                   | Purpose                                                        |
-| ------------------------ | -------------------------------------------------------------- |
-| `audits`                 | Service audits and validation reports                          |
+| Folder | Purpose |
+|--------|---------|
+| `archive` | Superseded and historical documentation retained for traceability |
+| `audits` | Service audits and validation reports |
 | `BACKUP_RESTORE_RECOVER` | Backup, restore, recovery, and disaster recovery documentation |
-| `decisions`              | Architecture Decision Records (ADRs) and project decisions     |
-| `draft_proposals`        | Proposed improvements awaiting review and approval             |
-| `engineering`            | Engineering standards and implementation guidance              |
-| `templates`              | Documentation templates and standards                          |
-| `troubleshooting`        | Problems encountered and their resolutions                     |
+| `changes` | Formal infrastructure and configuration change records |
+| `decisions` | Architecture Decision Records (ADRs) and project decisions |
+| `draft_proposals` | Proposed improvements awaiting review and approval |
+| `engineering` | Engineering standards, monitoring docs, charters, registers, and implementation guidance |
+| `incidents` | Problems encountered, resolutions, operational knowledge, and lessons learned |
+| `standards` | Approved project documentation and engineering standards |
+| `templates` | Documentation and engineering templates |
+
+Architecture and infrastructure visuals for Website v1 are maintained with the website presentation. Service setup information is maintained with the relevant service and engineering documentation.
 
 ---
 
 ## Goals
 
-- Document every deployed service.
+- Document deployed services and major supporting components.
 - Maintain reproducible infrastructure.
 - Protect the environment through verified backup and recovery procedures.
 - Keep secrets out of source control.
 - Continuously improve documentation through the Independent Standard Evolution (ISE) process.
+- Maintain incident and change traceability.
 - Produce operational documentation suitable for future administrators and technicians.
+- Keep repository documentation synchronized with the deployed environment.
 
 ---
 
 ## Audit Philosophy
 
-Every service is reviewed for:
+Service audits review:
 
 - Docker best practices
 - Security
@@ -65,6 +73,8 @@ Every service is reviewed for:
 - Environment variable management
 - Documentation quality
 - GitHub readiness
+
+Components introduced after the original service-audit milestone are reviewed during the milestone responsible for their operational or security maturity rather than being retroactively marked as previously audited.
 
 ---
 
@@ -84,4 +94,4 @@ Approved revisions are documented through the project's change management proces
 
 ---
 
-Documentation Overview v1.0.0
+Documentation Overview v1.1.0

@@ -4,9 +4,9 @@
 
 **Document:** Homelab Project Roadmap
 
-**Document Version:** 1.0.0
+**Document Version:** 1.1.0
 
-**Last Reviewed:** 2026-07-27
+**Last Reviewed:** 2026-11-01
 
 **Status:** Operational
 
@@ -161,62 +161,97 @@ Reduce manual administration while preserving approved operational standards.
 
 ---
 
-# Current Milestone
+# Completed Milestone
 
-## v0.8.0 — Website, Portfolio & Security
+## v0.8.0 — Website v1, Portfolio & Documentation
 
 ### Objectives
 
-Transform the completed homelab into a polished public portfolio while strengthening its security posture and publishing engineering documentation.
+Transform the operational homelab into a polished public portfolio and synchronize repository documentation with the deployed environment.
 
 ### Deliverables
 
-#### Website
+#### Website v1
 
-- Responsive website
-- Navigation
-- Landing page
-- Contact page
-
-#### Portfolio
-
-- Resume
-- About Me
-- Projects
-- Skills
-- Architecture diagrams
-- Infrastructure screenshots
+- Responsive public website
+- Portfolio, resume, background, projects, and homelab presentation
+- Responsive navigation and shared interaction standards
+- Architecture and infrastructure relationship visuals
+- Website v1 feature-freeze policy
 
 #### Documentation
 
-- Publish engineering documentation
-- Publish service documentation
-- Incident reports
-- Recovery documentation
-- Changelogs
-- Lessons learned
+- Public-facing engineering and homelab documentation presentation
+- Service and recovery documentation
+- Incident and change documentation
+- Repository documentation synchronization
+- Changelog, roadmap, and Project Improvement Register reconciliation
 
-#### Security
+#### Observability & Operations Added During the Milestone Window
 
-- Wazuh deployment
-- Security monitoring
+- Grafana Loki centralized logging
+- Grafana Alloy log collection
+- PLA website traffic metrics
+- Cloudflare traffic analytics collector and read API
+- Analytics backup and restore procedures
+- October Proxmox and Ubuntu Server IP migration documentation
+
+Security work originally associated with this milestone was intentionally moved to v0.9.0 so Website v1 and documentation could close without expanding scope.
+
+**Status:** Complete
+
+---
+
+# Current Milestone
+
+## v0.9.0 — Security, Operations & NOC
+
+### Objectives
+
+Strengthen the security and operational maturity of the homelab while creating a centralized view of infrastructure health and administrative status.
+
+### Security Deliverables
+
 - Secrets review
-- Hardening review
+- Host and service hardening review
+- Authentication and access review
+- External exposure review
+- Cloudflare Tunnel and access review
+- Docker security review
+- Proxmox security review
+- Patch-management policy
+- Backup security review
 - Disaster Recovery validation
+- Security-event and alerting strategy
+- Evaluate Wazuh deployment and either implement it or document the approved alternative / deferral
 
-**Status:** In Progress
+### Operations & NOC Deliverables
+
+- Centralized NOC / operations view
+- Grafana, Prometheus, Loki, Alloy, and Uptime Kuma integration
+- PLA and Cloudflare analytics visibility
+- Backup and Recovery Point status visibility
+- Security-event visibility
+- Proxmox and service-health visibility
+- Additional Grafana operational dashboards
+- Useful authenticated quick links and operational controls
+- Separation between monitoring and privileged control
+- API- or authentication-backed control paths rather than unsafe direct shell exposure
+
+### Operational Polish
+
+- Alerting review
+- Documentation cleanup discovered during operations work
+- Service-health consistency
+- Maintenance and patching workflow
+- Backup and recovery verification
+- Operational dashboard refinement
+
+**Status:** Current
 
 ---
 
 # Future Milestones
-
-## v0.9.0 — Reserved for Future Development
-
-This milestone is intentionally reserved until the completion of v0.8.0. Its objectives will be defined based on the project's direction at that time.
-
-**Status:** Reserved
-
----
 
 ## v1.0.0 — Initial Public Release
 
@@ -226,14 +261,31 @@ Publish the RevChatham Homelab as a complete, production-inspired portfolio proj
 
 ### Exit Criteria
 
-- Documentation complete
-- Website complete
+- Documentation synchronized and release-ready
+- Website v1 stable
 - Security baseline established
-- Recovery automation complete
+- Recovery automation operational
 - Repository standards finalized
+- NOC / operations baseline established
 - Public release ready
 
 **Status:** Target
+
+---
+
+# Website v2 Backlog
+
+Website v2 is intentionally separate from Website v1 maintenance.
+
+Potential Website v2 work may include:
+
+- New features
+- Major visual redesigns
+- New interaction patterns
+- Optional presentation enhancements
+- Additional portfolio experiences
+
+Website v1 remains eligible for defect, compatibility, accessibility, and security patches.
 
 ---
 
@@ -282,4 +334,4 @@ Success is measured by:
 
 ---
 
-Homelab Project Roadmap v1.0.0
+Homelab Project Roadmap v1.1.0

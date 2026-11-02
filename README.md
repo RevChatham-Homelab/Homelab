@@ -4,9 +4,9 @@
 
 **Document:** Repository README
 
-**Document Version:** 1.0.0
+**Document Version:** 1.1.0
 
-**Last Reviewed:** 2026-07-27
+**Last Reviewed:** 2026-11-01
 
 **Status:** Operational
 
@@ -15,7 +15,7 @@
 > A production-inspired homelab built to develop practical skills in Linux administration, Docker, networking, identity management, monitoring, documentation, and infrastructure security.
 
 ![Project Status](https://img.shields.io/badge/Status-Active-success)
-![Version](https://img.shields.io/badge/Version-v1.0.0-blue)
+![Version](https://img.shields.io/badge/Version-v0.9.0-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 ---
@@ -54,7 +54,7 @@ See:
 | Uptime Kuma | Service Monitoring | ✅ |
 | Nginx Proxy Manager | Reverse Proxy | ✅ |
 | Portainer | Docker Management | ✅ |
-| Portfolio Website | Personal Website | 🚧 |
+| Portfolio Website | Public Portfolio / Documentation Presentation | ✅ |
 
 ---
 
@@ -76,6 +76,7 @@ See:
 - Cloudflare Tunnel
 - Nginx Proxy Manager
 - Pi-hole
+- Tailscale
 
 ## Identity
 
@@ -83,11 +84,16 @@ See:
 - OpenID Connect (OIDC)
 - Single Sign-On (SSO)
 
-## Monitoring
+## Monitoring & Observability
 
 - Grafana
 - Prometheus
+- Grafana Loki
+- Grafana Alloy
 - Uptime Kuma
+- Nginx log exporter
+- PLA website traffic metrics
+- Cloudflare traffic analytics
 
 ## Development & Documentation
 
@@ -103,6 +109,7 @@ See:
 ```text
 homelab/
 ├── authentik/
+├── automation/
 ├── grafana/
 ├── homepage/
 ├── nginx-proxy-manager/
@@ -112,13 +119,16 @@ homelab/
 ├── uptime-kuma/
 ├── website/
 ├── docs/
+│   ├── archive/
 │   ├── audits/
 │   ├── BACKUP_RESTORE_RECOVER/
+│   ├── changes/
 │   ├── decisions/
 │   ├── draft_proposals/
 │   ├── engineering/
-│   ├── templates/
-│   └── incidents/
+│   ├── incidents/
+│   ├── standards/
+│   └── templates/
 ├── CHANGELOG.md
 ├── LICENSE
 └── README.md
@@ -159,23 +169,37 @@ Comprehensive project documentation is maintained in the `docs/` directory and i
 |-----------|-------|:------:|
 | **v0.6.0** | Backup, Restore & Recovery Framework | ✅ Completed |
 | **v0.7.0** | Recovery Automation & CBART | ✅ Completed |
-| **v0.8.0** | Website, Portfolio & Security | 🚧 In Progress |
-| **v0.9.0** | Reserved for Future Development | 📌 Reserved |
+| **v0.8.0** | Website v1, Portfolio & Documentation | ✅ Completed |
+| **v0.9.0** | Security, Operations & NOC | 🚧 Current |
 | **v1.0.0** | Initial Public Release | 🎯 Target |
 
 ---
 
 ## Current Milestone
 
-**v0.8.0 — Website, Portfolio & Security**
+**v0.9.0 — Security, Operations & NOC**
 
 ### Milestone Objectives
 
-- Develop the public portfolio website
-- Publish engineering documentation
-- Complete portfolio content
-- Integrate security improvements
-- Prepare the project for public release
+- Establish and document the project security baseline.
+- Review secrets, authentication, access, and externally exposed services.
+- Review Cloudflare Tunnel, Docker, Proxmox, and host security.
+- Define patching and security-maintenance practices.
+- Validate backup security and disaster-recovery readiness.
+- Evaluate centralized security monitoring, including Wazuh or a documented alternative.
+- Build a centralized NOC / operations view for monitoring the homelab.
+- Expand operational dashboards, alerting, and service-health visibility.
+- Keep monitoring and administrative control separated by appropriate authentication and authorization.
+
+---
+
+# Website Version Policy
+
+Website v1 is feature-frozen as of Milestone v0.8.0.
+
+Defects, regressions, broken links, compatibility issues, accessibility fixes, and security fixes may continue as Website v1 patches.
+
+New features, redesigns, major layout or interaction changes, and optional visual enhancements belong to Website v2.
 
 ---
 
@@ -213,4 +237,4 @@ This project is licensed under the MIT License.
 See the `LICENSE` file for details.
 
 
-Repository README v1.0.0
+Repository README v1.1.0

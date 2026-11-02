@@ -4,11 +4,11 @@
 
 **Document:** Project Improvement Register
 
-**Document Version:** 1.0.0
+**Document Version:** 1.1.0
 
 **Document Owner:** RevChatham
 
-**Last Reviewed:** 2026-07-16
+**Last Reviewed:** 2026-11-01
 
 **Status:** Operational
 
@@ -79,21 +79,21 @@ CHANGELOG
 
 # Improvement Register
 
-| ID | Improvement | Proposed Milestone | Status | Completed |
-|----|-------------|-------------------|--------|-----------|
-| PIR-001 | Operational Automation Framework | v0.7.0 | Planned | — |
-| PIR-002 | Operational 3-2-1 Backup Implementation | v0.7.0 | Planned | — |
-| PIR-003 | Backup Standards Refinement | v0.7.0 | Planned | — |
-| PIR-004 | Deploy Dozzle | v0.7.0 | Planned | — |
-| PIR-005 | Deploy Grafana Loki | v0.7.0 | Planned | — |
-| PIR-006 | Deploy Grafana Alloy | v0.7.0 | Planned | — |
-| PIR-007 | Additional Grafana Dashboards | v0.7.0 | Planned | — |
-| PIR-008 | README v1.1 Standardization | v0.8.0 | Planned | — |
-| PIR-009 | Portfolio Website Development | v0.9.0 | Planned | — |
-| PIR-010 | Architecture Diagrams | v0.9.0 | Planned | — |
-| PIR-011 | Docker Network Diagrams | v0.9.0 | Planned | — |
-| PIR-012 | Authentication Flow Diagrams | v0.9.0 | Planned | — |
-| PIR-013 | Reverse Proxy Architecture Diagram | v0.9.0 | Planned | — |
+| ID | Improvement | Milestone | Status | Completed / Disposition |
+|----|-------------|-----------|--------|-------------------------|
+| PIR-001 | Operational Automation Framework | v0.7.0 | Completed | 2026-07-27 |
+| PIR-002 | Operational 3-2-1 Backup Implementation | v0.7.0 | Completed | 2026-07-27 |
+| PIR-003 | Backup Standards Refinement | v0.7.0 | Completed | 2026-07-27 |
+| PIR-004 | Deploy Dozzle | v0.7.0 | Superseded | Centralized logging standardized on Grafana Loki and Grafana Alloy |
+| PIR-005 | Deploy Grafana Loki | v0.8.0 | Completed | 2026-08-09 |
+| PIR-006 | Deploy Grafana Alloy | v0.8.0 | Completed | 2026-08-09 |
+| PIR-007 | Additional Grafana Dashboards | v0.9.0 | Deferred | Moved to Security, Operations & NOC |
+| PIR-008 | README v1.1 Standardization | v0.8.0 | Completed | 2026-11-01 |
+| PIR-009 | Portfolio Website Development | v0.8.0 | Completed | 2026-11-01 |
+| PIR-010 | Architecture Diagrams | v0.8.0 | Completed | 2026-11-01 |
+| PIR-011 | Docker Network Diagrams | v0.8.0 | Superseded | Integrated Website v1 architecture / infrastructure relationship presentation |
+| PIR-012 | Authentication Flow Diagrams | v0.8.0 | Superseded | Integrated Website v1 architecture / infrastructure relationship presentation |
+| PIR-013 | Reverse Proxy Architecture Diagram | v0.8.0 | Superseded | Integrated Website v1 architecture / infrastructure relationship presentation |
 | PIR-014 | PROJECT_RETROSPECTIVE.md | v1.0.0 | Planned | — |
 
 ---
@@ -101,12 +101,13 @@ CHANGELOG
 # Status Definitions
 
 | Status | Meaning |
-|---------|---------|
+|--------|---------|
 | Planned | Approved for a future milestone. |
 | In Progress | Currently being implemented. |
 | Completed | Successfully implemented and verified. |
-| Deferred | Approved but intentionally postponed. |
-| Cancelled | Removed from future consideration. |
+| Deferred | Approved but intentionally postponed to a later milestone. |
+| Superseded | Replaced by another implementation or integrated deliverable that fulfills the original intent. |
+| Cancelled | Removed from future consideration without a replacement implementation. |
 
 ---
 
@@ -121,7 +122,7 @@ The Project Improvement Register is reviewed:
 
 Engineering improvements identified during an active milestone that are **not required** to complete the current milestone should be recorded in this register and deferred until milestone planning for a future release.
 
-Completed improvements remain in this register to preserve project history, engineering traceability, and project decision history.
+Completed and superseded improvements remain in this register to preserve project history, engineering traceability, and project decision history.
 
 ---
 
@@ -137,4 +138,4 @@ Completed improvements remain in this register to preserve project history, engi
 
 ---
 
-Project Improvement Register v1.0.0
+Project Improvement Register v1.1.0

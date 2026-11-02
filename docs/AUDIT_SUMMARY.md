@@ -4,9 +4,9 @@
 
 **Document:** Homelab Audit Summary
 
-**Document Version:** 1.0.0
+**Document Version:** 1.1.0
 
-**Last Reviewed:** 2026-07-15
+**Last Reviewed:** 2026-11-01
 
 **Status:** Operational
 
@@ -24,7 +24,7 @@
 | Portainer | v1.0.0 | ✅ Passed |
 | Nginx Proxy Manager | v1.0.0 | ✅ Passed |
 | Uptime Kuma | v1.0.0 | ✅ Passed |
-| Website | — | 🚧 In Progress |
+| Website v1 | — | ✅ Complete |
 
 ---
 
@@ -53,6 +53,19 @@ Completed during Milestone **v0.6.0**:
 
 ---
 
+Completed during Milestone **v0.8.0**:
+
+- Completed Website v1 and portfolio presentation.
+- Completed architecture and infrastructure relationship visuals.
+- Synchronized repository documentation with the deployed environment.
+- Added centralized logging through Grafana Loki and Grafana Alloy.
+- Added PLA website traffic metrics.
+- Added Cloudflare traffic analytics and backup / restore documentation.
+- Documented the October Proxmox and Ubuntu Server IP migration.
+- Declared Website v1 feature-frozen.
+
+---
+
 # Security Summary
 
 Current implementation includes:
@@ -65,7 +78,7 @@ Current implementation includes:
 - Authentik Single Sign-On (SSO)
 - Recovery Point verification using SHA-256
 
-Future security improvements will be tracked through future milestones.
+The formal security-baseline, hardening, exposure, patching, and security-monitoring review is assigned to Milestone **v0.9.0 — Security, Operations & NOC**.
 
 ---
 
@@ -79,21 +92,25 @@ Future security improvements will be tracked through future milestones.
 | Backup, Restore, and Recovery | ✅ Complete |
 | Templates | ✅ Complete |
 | Incidents | 🟡 Ongoing |
-| Architecture | 🟡 Ongoing |
+| Website Architecture / Infrastructure Visuals | ✅ Complete for Website v1 |
 
 ---
 
 # Current Milestone
 
-**v0.7.0 — Automation**
+**v0.9.0 — Security, Operations & NOC**
 
 Primary objectives:
 
-- Recovery Point automation
-- Backup automation
-- Verification automation
-- Repository quality assurance
+- Security baseline and hardening review
+- Secrets, authentication, and exposure review
+- Docker, Proxmox, and Cloudflare security review
+- Disaster Recovery validation
+- Security monitoring strategy
+- Centralized NOC / operations view
+- Operational dashboards and alerting
+- Service-health and maintenance polish
 
 ---
 
-Homelab Audit Summary v1.0.0
+Homelab Audit Summary v1.1.0
